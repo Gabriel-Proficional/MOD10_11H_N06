@@ -1,0 +1,16 @@
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\bin\Debug\net10.0\estudo em casa.exe
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\bin\Debug\net10.0\estudo em casa.deps.json
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\bin\Debug\net10.0\estudo em casa.runtimeconfig.json
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\bin\Debug\net10.0\estudo em casa.dll
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\bin\Debug\net10.0\estudo em casa.pdb
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\estudo em casa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\estudo em casa.AssemblyInfoInputs.cache
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\estudo em casa.AssemblyInfo.cs
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\estudo em casa.csproj.CoreCompileInputs.cache
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\estudo em casa.sourcelink.json
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\estudo em casa.dll
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\refint\estudo em casa.dll
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\estudo em casa.pdb
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\estudo em casa.genruntimeconfig.cache
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\ref\estudo em casa.dll
+C:\Users\ESEN\Documents\MOD10_11H_N06\estudo em casa\estudo em casa\obj\Debug\net10.0\estudo e.4A686E0F.Up2Date

@@ -57,7 +57,13 @@ namespace GestaoEquipamentos.Interface
 
             lblResumo.Text = "Equipamentos na lista: " + equipamentos.Count; //diz o numero de equipamentos
         }
-        
+        private Equipamento ObterEquipamentoSelecionado()
+        {
+            if (lvEquipamentos.SelectedIndices() == null)
+            {
+                return null;
+            }
+        }
         
         private void btnAdicionar_Click(object sender, EventArgs e)
         {
@@ -70,6 +76,7 @@ namespace GestaoEquipamentos.Interface
                 equipamentos.Add(form.EquipamentoCriado);
 
                 MostrarEquipamentos();
+                
             }
         }
 
@@ -78,6 +85,7 @@ namespace GestaoEquipamentos.Interface
             // TODO Fase 1: obter o equipamento selecionado (se não houver, mostrar uma mensagem),
             //              abrir new FormEquipamento(equipamento) e, se devolver OK,
             //              chamar MostrarEquipamentos()
+
         }
 
         private void btnRemover_Click(object sender, EventArgs e)

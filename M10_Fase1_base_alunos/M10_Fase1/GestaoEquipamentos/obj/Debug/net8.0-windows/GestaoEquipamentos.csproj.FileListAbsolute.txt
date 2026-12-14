@@ -31,3 +31,4 @@ C:\Users\ESEN\Documents\MOD10_11H_N06\M10_Fase1_base_alunos\M10_Fase1\GestaoEqui
 C:\Users\ESEN\Documents\MOD10_11H_N06\M10_Fase1_base_alunos\M10_Fase1\GestaoEquipamentos\obj\Debug\net8.0-windows\GestaoEquipamentos.genruntimeconfig.cache
 C:\Users\ESEN\Documents\MOD10_11H_N06\M10_Fase1_base_alunos\M10_Fase1\GestaoEquipamentos\obj\Debug\net8.0-windows\ref\GestaoEquipamentos.dll
 C:\Users\ESEN\Documents\MOD10_11H_N06\M10_Fase1_base_alunos\M10_Fase1\GestaoEquipamentos\obj\Debug\net8.0-windows\GestaoEq.ED7CE1F2.Up2Date
+C:\Users\ESEN\Documents\MOD10_11H_N06\M10_Fase1_base_alunos\M10_Fase1\GestaoEquipamentos\obj\Debug\net8.0-windows\GestaoEquipamentos.sourcelink.json
